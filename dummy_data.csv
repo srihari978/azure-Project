@@ -1,0 +1,11 @@
+id,name,email,department,role,joined_date,status
+1,Aarav Sharma,aarav.sharma@example.com,Engineering,Software Engineer,2024-03-15,Active
+2,Priya Patel,priya.patel@example.com,Product,Product Manager,2023-11-02,Active
+3,Rohan Verma,rohan.verma@example.com,Design,UX Designer,2024-01-20,Active
+4,Sneha Reddy,sneha.reddy@example.com,Marketing,Content Strategist,2022-08-10,Inactive
+5,Vikram Nair,vikram.nair@example.com,Sales,Account Executive,2025-02-01,Active
+6,Ananya Iyer,ananya.iyer@example.com,Engineering,QA Engineer,2024-07-12,Active
+7,Karthik Rao,karthik.rao@example.com,Finance,Financial Analyst,2023-05-19,Active
+8,Meera Joshi,meera.joshi@example.com,HR,HR Specialist,2024-09-05,On Leave
+9,Arjun Mehta,arjun.mehta@example.com,Operations,Operations Lead,2022-12-01,Active
+10,Divya Kapoor,divya.kapoor@example.com,Support,Customer Success,2025-06-18,Active
